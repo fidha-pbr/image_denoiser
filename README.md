@@ -248,3 +248,4 @@ Detailed project report and slide content are available in the `docs/` folder:
 - Output images are automatically written to `output/`
 - For best results, use high-resolution color images
 # image_denoiser
+# image_denoiser
