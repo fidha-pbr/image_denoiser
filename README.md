@@ -14,9 +14,19 @@
 
 ## Project Overview
 
-This final-year Computer Vision project demonstrates noise addition and removal using Gaussian noise and Salt & Pepper noise. The application uses OpenCV, NumPy, Matplotlib, and scikit-image to compare filter performance using PSNR, MSE, and SSIM metrics.
+Image Denoiser is a Python-based image processing application developed using OpenCV and Streamlit. The project focuses on reducing noise in digital images while maintaining important image details.
 
-The project provides an interactive Streamlit web application for uploading images, applying noise, and comparing denoising filters in real-time.
+The application allows users to introduce different types of noise, including Gaussian noise and Salt & Pepper noise, and apply multiple denoising techniques to restore image quality.
+
+Three filtering techniques are implemented:
+
+- Mean (Averaging) Filter
+- Gaussian Filter
+- Median Filter
+
+The performance of these filters is evaluated using image quality metrics such as Mean Squared Error (MSE), Peak Signal-to-Noise Ratio (PSNR), and Structural Similarity Index (SSIM).
+
+The project demonstrates practical applications of Digital Image Processing, computer vision, and image quality evaluation.
 
 ## Features
 
@@ -132,9 +142,14 @@ See `requirements.txt` for complete list with versions.
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Authors
 
-- **Your Name** - _Initial work_ - [Your GitHub](https://github.com/yourusername)
+## Author
+
+**Fathimath Fidha P.**
+
+B.Tech – Electronics and Communication Engineering
+
+[GitHub Profile](https://github.com/fidha-pbr)
 
 ## Acknowledgments
 
