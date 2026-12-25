@@ -4,8 +4,8 @@
 
 - Project Title: Image Noise Addition and Removal
 - Subtitle: Gaussian Noise and Salt & Pepper Noise Denoising
-- Author: [Your Name]
-- Course: Computer Vision / Final Year Project
+- Author: Fathimath Fidha P
+- Course: Digital signal processing 
 
 ## Slide 2: Problem Statement
 
