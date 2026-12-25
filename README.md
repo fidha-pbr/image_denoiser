@@ -39,7 +39,6 @@ The project demonstrates practical applications of Digital Image Processing, com
 - **Quality Metrics**: Automatic computation of PSNR, MSE, and SSIM for each filter
 - **Image Saving**: All output images are automatically saved to the `output/` folder
 - **Interactive GUI**: Streamlit interface with sliders for noise intensity and filter selection
-- **Webcam Support**: Real-time denoising option for webcam input
 
 ## Project Structure
 
@@ -111,11 +110,6 @@ CV/
 4. **View Results**: Compare original, noisy, and denoised images side-by-side
 5. **Check Metrics**: Review PSNR, MSE, and SSIM values for each filter
 6. **Save Results**: All processed images are automatically saved to the `output/` folder
-
-### Webcam Mode
-
-- Enable webcam option for real-time noise addition and removal
-- Adjust parameters and see live results
 
 ## Dependencies
 
