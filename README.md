@@ -1,13 +1,3 @@
-# Image Noise Addition and Removal
-<p align="center">
-  <img src="public\1.png"  />
-  <img src="public\2.png"  />
-  <img src="public\3.png"  />
-  <img src="public\4.png"  />
-  <img src="public\5.png"  />
- 
-</p>
-
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.0+-red.svg)](https://streamlit.io/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-4.0+-green.svg)](https://opencv.org/)
@@ -256,5 +246,5 @@ Detailed project report and slide content are available in the `docs/` folder:
 - Place your input test images in the `input/` folder
 - Output images are automatically written to `output/`
 - For best results, use high-resolution color images
-# image_denoiser
-# image_denoiser
+
+
